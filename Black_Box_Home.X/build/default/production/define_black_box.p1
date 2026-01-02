@@ -1,0 +1,2115 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"39 ./clcd.h
+[; ;./clcd.h: 39: void clcd_write(unsigned char byte, unsigned char mode);
+[v _clcd_write `(v ~T0 @X0 0 ef2`uc`uc ]
+[v F842 `(v ~T0 @X0 1 tf1`ul ]
+"92 N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\pic.h
+[v __delay `JF842 ~T0 @X0 0 e ]
+[p i __delay ]
+"17 ./ds1307.h
+[; ;./ds1307.h: 17: unsigned char read_ds1307(unsigned char addr);
+[v _read_ds1307 `(uc ~T0 @X0 0 ef1`uc ]
+"11 define_black_box.c
+[; ;define_black_box.c: 11: char *menu[]={"View Log","Clear Log","Download Log","Set Time","Change Password"};
+[v _time `uc ~T0 @X0 -> 0 `x e ]
+"37 ./clcd.h
+[; ;./clcd.h: 37: void clcd_putch(const char data, unsigned char addr);
+[v _clcd_putch `(v ~T0 @X0 0 ef2`Cuc`uc ]
+"38
+[; ;./clcd.h: 38: void clcd_print(const char *str, unsigned char addr);
+[v _clcd_print `(v ~T0 @X0 0 ef2`*Cuc`uc ]
+"10 define_black_box.c
+[; ;define_black_box.c: 10: int event_count=-1;
+[v _clock_reg `uc ~T0 @X0 -> 0 `x e ]
+"16 ./at24c04.h
+[; ;./at24c04.h: 16: unsigned char eeprom_at24c04_random_read(unsigned char addr);
+[v _eeprom_at24c04_random_read `(uc ~T0 @X0 0 ef1`uc ]
+"47 N:\Microchip\xc8\v2.36\pic\include\c90\string.h
+[; ;N:\Microchip\xc8\v2.36\pic\include\c90\string.h: 47: extern int strncmp(const char *, const char *, size_t);
+[v _strncmp `(i ~T0 @X0 0 ef3`*Cuc`*Cuc`ui ]
+"39
+[; ;N:\Microchip\xc8\v2.36\pic\include\c90\string.h: 39: extern char * strncpy(char *, const char *, size_t);
+[v _strncpy `(*uc ~T0 @X0 0 ef3`*uc`*Cuc`ui ]
+"12 ./define_black_box.h
+[; ;./define_black_box.h: 12: void log_event();
+[v _log_event `(v ~T0 @X0 0 e? ]
+"18 ./at24c04.h
+[; ;./at24c04.h: 18: void eeprom_at24c04_str_write(unsigned char addr, unsigned char *data);
+[v _eeprom_at24c04_str_write `(v ~T0 @X0 0 ef2`uc`*uc ]
+"32 ./digital_keypad.h
+[; ;./digital_keypad.h: 32: unsigned char read_digital_keypad(unsigned char mode);
+[v _read_digital_keypad `(uc ~T0 @X0 0 ef1`uc ]
+"13 define_black_box.c
+[; ;define_black_box.c: 13: void clear_screen(void)
+[v _wait `uc ~T0 @X0 0 e ]
+"2902 N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2902: extern volatile __bit TMR2ON __attribute__((address(0x92)));
+[v _TMR2ON `Vb ~T0 @X0 0 e@146 ]
+"10 ./uart.h
+[; ;./uart.h: 10: void init_uart(unsigned long baud);
+[v _init_uart `(v ~T0 @X0 0 ef1`ul ]
+"13
+[; ;./uart.h: 13: void puts(const char *s);
+[v _puts `(v ~T0 @X0 0 ef1`*Cuc ]
+"12
+[; ;./uart.h: 12: void putchar(unsigned char data);
+[v _putchar `(v ~T0 @X0 0 ef1`uc ]
+"18 ./ds1307.h
+[; ;./ds1307.h: 18: void write_ds1307(unsigned char addr, unsigned char data);
+[v _write_ds1307 `(v ~T0 @X0 0 ef2`uc`uc ]
+"54 N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 54: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"61
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 61: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"68
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 68: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"75
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 75: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"161
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 161: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"168
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 168: __asm("PORTA equ 05h");
+[; <" PORTA equ 05h ;# ">
+"218
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 218: __asm("PORTB equ 06h");
+[; <" PORTB equ 06h ;# ">
+"280
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 280: __asm("PORTC equ 07h");
+[; <" PORTC equ 07h ;# ">
+"342
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 342: __asm("PORTD equ 08h");
+[; <" PORTD equ 08h ;# ">
+"404
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 404: __asm("PORTE equ 09h");
+[; <" PORTE equ 09h ;# ">
+"436
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 436: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"456
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 456: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"534
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 534: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"596
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 596: __asm("PIR2 equ 0Dh");
+[; <" PIR2 equ 0Dh ;# ">
+"636
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 636: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"643
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 643: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"650
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 650: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"657
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 657: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"732
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 732: __asm("TMR2 equ 011h");
+[; <" TMR2 equ 011h ;# ">
+"739
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 739: __asm("T2CON equ 012h");
+[; <" T2CON equ 012h ;# ">
+"810
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 810: __asm("SSPBUF equ 013h");
+[; <" SSPBUF equ 013h ;# ">
+"817
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 817: __asm("SSPCON equ 014h");
+[; <" SSPCON equ 014h ;# ">
+"887
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 887: __asm("CCPR1 equ 015h");
+[; <" CCPR1 equ 015h ;# ">
+"894
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 894: __asm("CCPR1L equ 015h");
+[; <" CCPR1L equ 015h ;# ">
+"901
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 901: __asm("CCPR1H equ 016h");
+[; <" CCPR1H equ 016h ;# ">
+"908
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 908: __asm("CCP1CON equ 017h");
+[; <" CCP1CON equ 017h ;# ">
+"966
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 966: __asm("RCSTA equ 018h");
+[; <" RCSTA equ 018h ;# ">
+"1061
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1061: __asm("TXREG equ 019h");
+[; <" TXREG equ 019h ;# ">
+"1068
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1068: __asm("RCREG equ 01Ah");
+[; <" RCREG equ 01Ah ;# ">
+"1075
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1075: __asm("CCPR2 equ 01Bh");
+[; <" CCPR2 equ 01Bh ;# ">
+"1082
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1082: __asm("CCPR2L equ 01Bh");
+[; <" CCPR2L equ 01Bh ;# ">
+"1089
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1089: __asm("CCPR2H equ 01Ch");
+[; <" CCPR2H equ 01Ch ;# ">
+"1096
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1096: __asm("CCP2CON equ 01Dh");
+[; <" CCP2CON equ 01Dh ;# ">
+"1154
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1154: __asm("ADRESH equ 01Eh");
+[; <" ADRESH equ 01Eh ;# ">
+"1161
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1161: __asm("ADCON0 equ 01Fh");
+[; <" ADCON0 equ 01Fh ;# ">
+"1257
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1257: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"1327
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1327: __asm("TRISA equ 085h");
+[; <" TRISA equ 085h ;# ">
+"1377
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1377: __asm("TRISB equ 086h");
+[; <" TRISB equ 086h ;# ">
+"1439
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1439: __asm("TRISC equ 087h");
+[; <" TRISC equ 087h ;# ">
+"1501
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1501: __asm("TRISD equ 088h");
+[; <" TRISD equ 088h ;# ">
+"1563
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1563: __asm("TRISE equ 089h");
+[; <" TRISE equ 089h ;# ">
+"1620
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1620: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"1682
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1682: __asm("PIE2 equ 08Dh");
+[; <" PIE2 equ 08Dh ;# ">
+"1722
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1722: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"1756
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1756: __asm("SSPCON2 equ 091h");
+[; <" SSPCON2 equ 091h ;# ">
+"1818
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1818: __asm("PR2 equ 092h");
+[; <" PR2 equ 092h ;# ">
+"1825
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1825: __asm("SSPADD equ 093h");
+[; <" SSPADD equ 093h ;# ">
+"1832
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 1832: __asm("SSPSTAT equ 094h");
+[; <" SSPSTAT equ 094h ;# ">
+"2001
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2001: __asm("TXSTA equ 098h");
+[; <" TXSTA equ 098h ;# ">
+"2082
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2082: __asm("SPBRG equ 099h");
+[; <" SPBRG equ 099h ;# ">
+"2089
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2089: __asm("CMCON equ 09Ch");
+[; <" CMCON equ 09Ch ;# ">
+"2159
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2159: __asm("CVRCON equ 09Dh");
+[; <" CVRCON equ 09Dh ;# ">
+"2224
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2224: __asm("ADRESL equ 09Eh");
+[; <" ADRESL equ 09Eh ;# ">
+"2231
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2231: __asm("ADCON1 equ 09Fh");
+[; <" ADCON1 equ 09Fh ;# ">
+"2290
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2290: __asm("EEDATA equ 010Ch");
+[; <" EEDATA equ 010Ch ;# ">
+"2297
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2297: __asm("EEADR equ 010Dh");
+[; <" EEADR equ 010Dh ;# ">
+"2304
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2304: __asm("EEDATH equ 010Eh");
+[; <" EEDATH equ 010Eh ;# ">
+"2311
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2311: __asm("EEADRH equ 010Fh");
+[; <" EEADRH equ 010Fh ;# ">
+"2318
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2318: __asm("EECON1 equ 018Ch");
+[; <" EECON1 equ 018Ch ;# ">
+"2363
+[; ;N:/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc\pic16lf877a.h: 2363: __asm("EECON2 equ 018Dh");
+[; <" EECON2 equ 018Dh ;# ">
+"8 define_black_box.c
+[; ;define_black_box.c: 8: char sys_pass[4];
+[p x WDTE  =  OFF         ]
+"12
+[; ;define_black_box.c: 12: 
+[v _sec `uc ~T0 @X0 1 e ]
+[v _return_time `uc ~T0 @X0 1 e ]
+"14
+[; ;define_black_box.c: 14: {
+[v _pass_change `uc ~T0 @X0 1 s ]
+"15
+[; ;define_black_box.c: 15:     clcd_write(0x01, 0);
+[v _the_change `uc ~T0 @X0 1 e ]
+[v _ind `uc ~T0 @X0 1 e ]
+"16
+[; ;define_black_box.c: 16:     _delay((unsigned long)((500)*(20000000/4000000.0)));
+[v _log `uc ~T0 @X0 -> 11 `i e ]
+"17
+[; ;define_black_box.c: 17: }
+[v _vpos `ui ~T0 @X0 1 e ]
+"18
+[; ;define_black_box.c: 18: 
+[v _sys_pass `uc ~T0 @X0 -> 4 `i e ]
+"19
+[; ;define_black_box.c: 19: void get_time(unsigned char *clock_reg)
+[v _pos `uc ~T0 @X0 1 e ]
+[i _pos
+-> -U -> 1 `i `uc
+]
+"20
+[; ;define_black_box.c: 20: {
+[v _event_count `i ~T0 @X0 1 e ]
+[i _event_count
+-U -> 1 `i
+]
+"21
+[; ;define_black_box.c: 21: 
+[v _menu `*uc ~T0 @X0 -> 5 `i e ]
+[i _menu
+:U ..
+:s 1C
+:s 2C
+:s 3C
+:s 4C
+:s 5C
+..
+]
+"23
+[; ;define_black_box.c: 23:     clock_reg[0] = read_ds1307(0x02);
+[v _clear_screen `(v ~T0 @X0 1 ef ]
+"24
+[; ;define_black_box.c: 24:     clock_reg[1] = read_ds1307(0x01);
+{
+[e :U _clear_screen ]
+[f ]
+"25
+[; ;define_black_box.c: 25:     clock_reg[2] = read_ds1307(0x00);
+[e ( _clcd_write (2 , -> -> 1 `i `uc -> -> 0 `i `uc ]
+"26
+[; ;define_black_box.c: 26: 
+[e ( __delay (1 -> * -> -> 500 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"27
+[; ;define_black_box.c: 27:     time[0] = ((clock_reg[0] >> 4) & 0x03) + '0';
+[e :UE 95 ]
+}
+"29
+[; ;define_black_box.c: 29:     time[2] = ((clock_reg[1] >> 4) & 0x07) + '0';
+[v _get_time `(v ~T0 @X0 1 ef1`*uc ]
+"30
+[; ;define_black_box.c: 30:     time[3] = (clock_reg[1] & 0x0F) + '0';
+{
+[e :U _get_time ]
+"29
+[; ;define_black_box.c: 29:     time[2] = ((clock_reg[1] >> 4) & 0x07) + '0';
+[v _clock_reg `*uc ~T0 @X0 1 r1 ]
+"30
+[; ;define_black_box.c: 30:     time[3] = (clock_reg[1] & 0x0F) + '0';
+[f ]
+"33
+[; ;define_black_box.c: 33:     time[6] = '\0';
+[e = *U + _clock_reg * -> -> 0 `i `x -> -> # *U _clock_reg `i `x ( _read_ds1307 (1 -> -> 2 `i `uc ]
+"34
+[; ;define_black_box.c: 34: }
+[e = *U + _clock_reg * -> -> 1 `i `x -> -> # *U _clock_reg `i `x ( _read_ds1307 (1 -> -> 1 `i `uc ]
+"35
+[; ;define_black_box.c: 35: void display_time(unsigned char *clock_reg)
+[e = *U + _clock_reg * -> -> 2 `i `x -> -> # *U _clock_reg `i `x ( _read_ds1307 (1 -> -> 0 `i `uc ]
+"37
+[; ;define_black_box.c: 37: 
+[e = *U + &U _time * -> -> -> 0 `i `ui `ux -> -> # *U &U _time `ui `ux -> + -> & >> -> *U + _clock_reg * -> -> 0 `i `x -> -> # *U _clock_reg `i `x `i -> 4 `i -> 3 `i `ui -> 48 `ui `uc ]
+"38
+[; ;define_black_box.c: 38: 
+[e = *U + &U _time * -> -> -> 1 `i `ui `ux -> -> # *U &U _time `ui `ux -> + -> & -> *U + _clock_reg * -> -> 0 `i `x -> -> # *U _clock_reg `i `x `i -> 15 `i `ui -> 48 `ui `uc ]
+"39
+[; ;define_black_box.c: 39: 
+[e = *U + &U _time * -> -> -> 2 `i `ui `ux -> -> # *U &U _time `ui `ux -> + -> & >> -> *U + _clock_reg * -> -> 1 `i `x -> -> # *U _clock_reg `i `x `i -> 4 `i -> 7 `i `ui -> 48 `ui `uc ]
+"40
+[; ;define_black_box.c: 40: 
+[e = *U + &U _time * -> -> -> 3 `i `ui `ux -> -> # *U &U _time `ui `ux -> + -> & -> *U + _clock_reg * -> -> 1 `i `x -> -> # *U _clock_reg `i `x `i -> 15 `i `ui -> 48 `ui `uc ]
+"41
+[; ;define_black_box.c: 41: 
+[e = *U + &U _time * -> -> -> 4 `i `ui `ux -> -> # *U &U _time `ui `ux -> + -> & >> -> *U + _clock_reg * -> -> 2 `i `x -> -> # *U _clock_reg `i `x `i -> 4 `i -> 7 `i `ui -> 48 `ui `uc ]
+"42
+[; ;define_black_box.c: 42: 
+[e = *U + &U _time * -> -> -> 5 `i `ui `ux -> -> # *U &U _time `ui `ux -> + -> & -> *U + _clock_reg * -> -> 2 `i `x -> -> # *U _clock_reg `i `x `i -> 15 `i `ui -> 48 `ui `uc ]
+"43
+[; ;define_black_box.c: 43:     clcd_putch(time[0], (0xC0 + 2));
+[e = *U + &U _time * -> -> -> 6 `i `ui `ux -> -> # *U &U _time `ui `ux -> -> 0 `ui `uc ]
+"44
+[; ;define_black_box.c: 44:     clcd_putch(time[1], (0xC0 + 3));
+[e :UE 96 ]
+}
+"45
+[; ;define_black_box.c: 45:     clcd_putch(':', (0xC0 + 4));
+[v _display_time `(v ~T0 @X0 1 ef1`*uc ]
+"46
+[; ;define_black_box.c: 46:     clcd_putch(time[2], (0xC0 + 5));
+{
+[e :U _display_time ]
+"45
+[; ;define_black_box.c: 45:     clcd_putch(':', (0xC0 + 4));
+[v _clock_reg `*uc ~T0 @X0 1 r1 ]
+"46
+[; ;define_black_box.c: 46:     clcd_putch(time[2], (0xC0 + 5));
+[f ]
+"53
+[; ;define_black_box.c: 53: {
+[e ( _clcd_putch (2 , -> *U + &U _time * -> -> -> 0 `i `ui `ux -> -> # *U &U _time `ui `ux `uc -> + -> 192 `i -> 2 `i `uc ]
+"54
+[; ;define_black_box.c: 54:     char buff[3];
+[e ( _clcd_putch (2 , -> *U + &U _time * -> -> -> 1 `i `ui `ux -> -> # *U &U _time `ui `ux `uc -> + -> 192 `i -> 3 `i `uc ]
+"55
+[; ;define_black_box.c: 55: 
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 192 `i -> 4 `i `uc ]
+"56
+[; ;define_black_box.c: 56:     buff[0] = (speed/10) + '0';
+[e ( _clcd_putch (2 , -> *U + &U _time * -> -> -> 2 `i `ui `ux -> -> # *U &U _time `ui `ux `uc -> + -> 192 `i -> 5 `i `uc ]
+"57
+[; ;define_black_box.c: 57:     buff[1] = (speed%10) + '0';
+[e ( _clcd_putch (2 , -> *U + &U _time * -> -> -> 3 `i `ui `ux -> -> # *U &U _time `ui `ux `uc -> + -> 192 `i -> 6 `i `uc ]
+"58
+[; ;define_black_box.c: 58:     buff[2] = '\0';
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 192 `i -> 7 `i `uc ]
+"59
+[; ;define_black_box.c: 59:     clcd_putch(buff[0], (0xC0 + 14));
+[e ( _clcd_putch (2 , -> *U + &U _time * -> -> -> 4 `i `ui `ux -> -> # *U &U _time `ui `ux `uc -> + -> 192 `i -> 8 `i `uc ]
+"60
+[; ;define_black_box.c: 60:     clcd_putch(buff[1], (0xC0 + 15));
+[e ( _clcd_putch (2 , -> *U + &U _time * -> -> -> 5 `i `ui `ux -> -> # *U &U _time `ui `ux `uc -> + -> 192 `i -> 9 `i `uc ]
+"61
+[; ;define_black_box.c: 61: 
+[e :UE 97 ]
+}
+"62
+[; ;define_black_box.c: 62: }
+[v _display_speed `(v ~T0 @X0 1 ef1`us ]
+"63
+[; ;define_black_box.c: 63: void disp_dashbord(unsigned char *event, unsigned short speed)
+{
+[e :U _display_speed ]
+"62
+[; ;define_black_box.c: 62: }
+[v _speed `us ~T0 @X0 1 r1 ]
+"63
+[; ;define_black_box.c: 63: void disp_dashbord(unsigned char *event, unsigned short speed)
+[f ]
+"64
+[; ;define_black_box.c: 64: {
+[v _buff `uc ~T0 @X0 -> 3 `i a ]
+"66
+[; ;define_black_box.c: 66:     clcd_print("  TIME     E  SP",(0x80 + 0));
+[e = *U + &U _buff * -> -> -> 0 `i `ui `ux -> -> # *U &U _buff `ui `ux -> + / -> _speed `ui -> -> 10 `i `ui -> 48 `ui `uc ]
+"67
+[; ;define_black_box.c: 67: 
+[e = *U + &U _buff * -> -> -> 1 `i `ui `ux -> -> # *U &U _buff `ui `ux -> + % -> _speed `ui -> -> 10 `i `ui -> 48 `ui `uc ]
+"68
+[; ;define_black_box.c: 68:     get_time(clock_reg);
+[e = *U + &U _buff * -> -> -> 2 `i `ui `ux -> -> # *U &U _buff `ui `ux -> -> 0 `ui `uc ]
+"69
+[; ;define_black_box.c: 69:     display_time(clock_reg);
+[e ( _clcd_putch (2 , *U + &U _buff * -> -> -> 0 `i `ui `ux -> -> # *U &U _buff `ui `ux -> + -> 192 `i -> 14 `i `uc ]
+"70
+[; ;define_black_box.c: 70: 
+[e ( _clcd_putch (2 , *U + &U _buff * -> -> -> 1 `i `ui `ux -> -> # *U &U _buff `ui `ux -> + -> 192 `i -> 15 `i `uc ]
+"72
+[; ;define_black_box.c: 72: 
+[e :UE 98 ]
+}
+"73
+[; ;define_black_box.c: 73:     clcd_print(event,(0xC0 + 11));
+[v _disp_dashbord `(v ~T0 @X0 1 ef2`*uc`us ]
+"74
+[; ;define_black_box.c: 74: }
+{
+[e :U _disp_dashbord ]
+"73
+[; ;define_black_box.c: 73:     clcd_print(event,(0xC0 + 11));
+[v _event `*uc ~T0 @X0 1 r1 ]
+[v _speed `us ~T0 @X0 1 r2 ]
+"74
+[; ;define_black_box.c: 74: }
+[f ]
+"76
+[; ;define_black_box.c: 76: 
+[e ( _clcd_print (2 , :s 6C -> + -> 128 `i -> 0 `i `uc ]
+"78
+[; ;define_black_box.c: 78: char login(unsigned char key, unsigned char reset_flag)
+[e ( _get_time (1 &U _clock_reg ]
+"79
+[; ;define_black_box.c: 79: {
+[e ( _display_time (1 &U _clock_reg ]
+"81
+[; ;define_black_box.c: 81:        static char new_pass[4];
+[e ( _display_speed (1 _speed ]
+"83
+[; ;define_black_box.c: 83:        if(reset_flag==0x01)
+[e ( _clcd_print (2 , -> _event `*Cuc -> + -> 192 `i -> 11 `i `uc ]
+"84
+[; ;define_black_box.c: 84:         {
+[e :UE 99 ]
+}
+"88
+[; ;define_black_box.c: 88:            new_pass[0]='\0';
+[v _login `(uc ~T0 @X0 1 ef2`uc`uc ]
+"89
+[; ;define_black_box.c: 89:            new_pass[1]='\0';
+{
+[e :U _login ]
+"88
+[; ;define_black_box.c: 88:            new_pass[0]='\0';
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+"89
+[; ;define_black_box.c: 89:            new_pass[1]='\0';
+[f ]
+"91
+[; ;define_black_box.c: 91:            new_pass[3]='\0';
+[v F1044 `uc ~T0 @X0 -> 4 `i s new_pass ]
+"92
+[; ;define_black_box.c: 92:            key=0x3F;
+[v F1045 `uc ~T0 @X0 1 s i ]
+[i F1045
+-> -> 0 `i `uc
+]
+[v F1046 `uc ~T0 @X0 1 s attempt_rem ]
+"93
+[; ;define_black_box.c: 93:         }
+[e $ ! == -> _reset_flag `i -> 1 `i 101  ]
+"94
+[; ;define_black_box.c: 94: 
+{
+"95
+[; ;define_black_box.c: 95:        if(return_time==0)
+[e = F1045 -> -> 0 `i `uc ]
+"96
+[; ;define_black_box.c: 96:        { return 0x02; }
+[e = F1046 -> -> 3 `i `uc ]
+"97
+[; ;define_black_box.c: 97: 
+[e = _return_time -> -> 5 `i `uc ]
+"98
+[; ;define_black_box.c: 98:        if(key==0x37 && i<4)
+[e = *U + &U F1044 * -> -> -> 0 `i `ui `ux -> -> # *U &U F1044 `ui `ux -> -> 0 `ui `uc ]
+"99
+[; ;define_black_box.c: 99:         {
+[e = *U + &U F1044 * -> -> -> 1 `i `ui `ux -> -> # *U &U F1044 `ui `ux -> -> 0 `ui `uc ]
+"100
+[; ;define_black_box.c: 100: 
+[e = *U + &U F1044 * -> -> -> 2 `i `ui `ux -> -> # *U &U F1044 `ui `ux -> -> 0 `ui `uc ]
+"101
+[; ;define_black_box.c: 101:             new_pass[i]='0';
+[e = *U + &U F1044 * -> -> -> 3 `i `ui `ux -> -> # *U &U F1044 `ui `ux -> -> 0 `ui `uc ]
+"102
+[; ;define_black_box.c: 102:             clcd_putch('*',(0xC0 + 6 + i));
+[e = _key -> -> 63 `i `uc ]
+"103
+[; ;define_black_box.c: 103:             i++;
+}
+[e :U 101 ]
+"105
+[; ;define_black_box.c: 105:         }
+[e $ ! == -> _return_time `i -> 0 `i 102  ]
+"106
+[; ;define_black_box.c: 106:        else if(key==0x2F && i<4)
+{
+[e ) -> -> 2 `i `uc ]
+[e $UE 100  ]
+}
+[e :U 102 ]
+"108
+[; ;define_black_box.c: 108: 
+[e $ ! && == -> _key `i -> 55 `i < -> F1045 `i -> 4 `i 103  ]
+"109
+[; ;define_black_box.c: 109:             new_pass[i]='1';
+{
+"111
+[; ;define_black_box.c: 111:             i++;
+[e = *U + &U F1044 * -> F1045 `ux -> -> # *U &U F1044 `ui `ux -> -> 48 `ui `uc ]
+"112
+[; ;define_black_box.c: 112:             return_time=5;
+[e ( _clcd_putch (2 , -> -> 42 `ui `uc -> + + -> 192 `i -> 6 `i -> F1045 `i `uc ]
+"113
+[; ;define_black_box.c: 113:         }
+[e ++ F1045 -> -> 1 `i `uc ]
+"114
+[; ;define_black_box.c: 114: 
+[e = _return_time -> -> 5 `i `uc ]
+"115
+[; ;define_black_box.c: 115:        if(i==4)
+}
+[e $U 104  ]
+"116
+[; ;define_black_box.c: 116:         {
+[e :U 103 ]
+[e $ ! && == -> _key `i -> 47 `i < -> F1045 `i -> 4 `i 105  ]
+"117
+[; ;define_black_box.c: 117:             for(int j=0; j<4; j++)
+{
+"119
+[; ;define_black_box.c: 119:                 if(pass_change!=1)
+[e = *U + &U F1044 * -> F1045 `ux -> -> # *U &U F1044 `ui `ux -> -> 49 `ui `uc ]
+"120
+[; ;define_black_box.c: 120:                 {
+[e ( _clcd_putch (2 , -> -> 42 `ui `uc -> + + -> 192 `i -> 6 `i -> F1045 `i `uc ]
+"121
+[; ;define_black_box.c: 121:                     sys_pass[j]=eeprom_at24c04_random_read(j);
+[e ++ F1045 -> -> 1 `i `uc ]
+"122
+[; ;define_black_box.c: 122:                     pass_change=0;
+[e = _return_time -> -> 5 `i `uc ]
+"123
+[; ;define_black_box.c: 123:                 }
+}
+[e :U 105 ]
+[e :U 104 ]
+"125
+[; ;define_black_box.c: 125: 
+[e $ ! == -> F1045 `i -> 4 `i 106  ]
+"126
+[; ;define_black_box.c: 126:             if(strncmp(new_pass, sys_pass,4)==0)
+{
+"127
+[; ;define_black_box.c: 127:             {
+{
+[v _j `i ~T0 @X0 1 a ]
+[e = _j -> 0 `i ]
+[e $ < _j -> 4 `i 107  ]
+[e $U 108  ]
+[e :U 107 ]
+"128
+[; ;define_black_box.c: 128: 
+{
+"129
+[; ;define_black_box.c: 129: 
+[e $ ! != -> _pass_change `i -> 1 `i 110  ]
+"130
+[; ;define_black_box.c: 130: 
+{
+"131
+[; ;define_black_box.c: 131:                 return 0x11;
+[e = *U + &U _sys_pass * -> -> _j `ui `ux -> -> # *U &U _sys_pass `ui `ux -> ( _eeprom_at24c04_random_read (1 -> _j `uc `uc ]
+"132
+[; ;define_black_box.c: 132:             }
+[e = _pass_change -> -> 0 `i `uc ]
+"133
+[; ;define_black_box.c: 133:             else
+}
+[e :U 110 ]
+"134
+[; ;define_black_box.c: 134:             {
+}
+[e ++ _j -> 1 `i ]
+[e $ < _j -> 4 `i 107  ]
+[e :U 108 ]
+}
+"136
+[; ;define_black_box.c: 136:                 if(attempt_rem==0)
+[e $ ! == ( _strncmp (3 , , -> &U F1044 `*Cuc -> &U _sys_pass `*Cuc -> -> 4 `i `ui -> 0 `i 111  ]
+"137
+[; ;define_black_box.c: 137:                 {
+{
+"141
+[; ;define_black_box.c: 141:                     clcd_write(0x0C,0);
+[e ) -> -> 17 `i `uc ]
+[e $UE 100  ]
+"142
+[; ;define_black_box.c: 142:                     _delay((unsigned long)((100)*(20000000/4000000.0)));
+}
+[e $U 112  ]
+"143
+[; ;define_black_box.c: 143:                     clcd_print(" YOU'R BLOCKED ",(0x80 + 0));
+[e :U 111 ]
+"144
+[; ;define_black_box.c: 144:                     clcd_print(" wait..  60secs",(0xC0 + 0));
+{
+"145
+[; ;define_black_box.c: 145:                     sec=60;
+[e -- F1046 -> -> 1 `i `uc ]
+"146
+[; ;define_black_box.c: 146: 
+[e $ ! == -> F1046 `i -> 0 `i 113  ]
+"147
+[; ;define_black_box.c: 147:                     while(sec)
+{
+"149
+[; ;define_black_box.c: 149: 
+[e ( _clear_screen ..  ]
+"151
+[; ;define_black_box.c: 151:                         clcd_putch((sec%10+'0'),(0xC0 + 10));
+[e ( _clcd_write (2 , -> -> 12 `i `uc -> -> 0 `i `uc ]
+"152
+[; ;define_black_box.c: 152:                     }
+[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"153
+[; ;define_black_box.c: 153:                     attempt_rem=3;
+[e ( _clcd_print (2 , :s 7C -> + -> 128 `i -> 0 `i `uc ]
+"154
+[; ;define_black_box.c: 154:                 }
+[e ( _clcd_print (2 , :s 8C -> + -> 192 `i -> 0 `i `uc ]
+"155
+[; ;define_black_box.c: 155:                 else
+[e = _sec -> -> 60 `i `uc ]
+"157
+[; ;define_black_box.c: 157:                     clear_screen();
+[e $U 114  ]
+[e :U 115 ]
+"158
+[; ;define_black_box.c: 158:                     clcd_print(" WRONG PASSWORD ",(0x80 + 0));
+{
+"160
+[; ;define_black_box.c: 160:                     clcd_print("Attempt Remains",(0xC0 + 2));
+[e ( _clcd_putch (2 , -> + -> / -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 9 `i `uc ]
+"161
+[; ;define_black_box.c: 161:                     _delay((unsigned long)((3000)*(20000000/4000.0)));
+[e ( _clcd_putch (2 , -> + -> % -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 10 `i `uc ]
+"162
+[; ;define_black_box.c: 162:                 }
+}
+[e :U 114 ]
+"157
+[; ;define_black_box.c: 157:                     clear_screen();
+[e $ != -> _sec `i -> 0 `i 115  ]
+[e :U 116 ]
+"163
+[; ;define_black_box.c: 163:                 clear_screen();
+[e = F1046 -> -> 3 `i `uc ]
+"164
+[; ;define_black_box.c: 164:                 clcd_print(" ENTER PASSWORD ",(0x80 + 0));
+}
+[e $U 117  ]
+"165
+[; ;define_black_box.c: 165:                 clcd_write((0xC0 + 6),0);
+[e :U 113 ]
+"166
+[; ;define_black_box.c: 166:                 clcd_write(0x0F,0);
+{
+"167
+[; ;define_black_box.c: 167: 
+[e ( _clear_screen ..  ]
+"168
+[; ;define_black_box.c: 168:                 i=0;
+[e ( _clcd_print (2 , :s 9C -> + -> 128 `i -> 0 `i `uc ]
+"169
+[; ;define_black_box.c: 169:                 return_time=5;
+[e ( _clcd_putch (2 , -> + -> F1046 `ui -> 48 `ui `uc -> + -> 192 `i -> 0 `i `uc ]
+"170
+[; ;define_black_box.c: 170:             }
+[e ( _clcd_print (2 , :s 10C -> + -> 192 `i -> 2 `i `uc ]
+"171
+[; ;define_black_box.c: 171: 
+[e ( __delay (1 -> * -> -> 3000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"172
+[; ;define_black_box.c: 172:         }
+}
+[e :U 117 ]
+"173
+[; ;define_black_box.c: 173:        return 5;
+[e ( _clear_screen ..  ]
+"174
+[; ;define_black_box.c: 174:     }
+[e ( _clcd_print (2 , :s 11C -> + -> 128 `i -> 0 `i `uc ]
+"175
+[; ;define_black_box.c: 175: 
+[e ( _clcd_write (2 , -> + -> 192 `i -> 6 `i `uc -> -> 0 `i `uc ]
+"176
+[; ;define_black_box.c: 176: char login_menu(unsigned char key, unsigned char reset_flag)
+[e ( _clcd_write (2 , -> -> 15 `i `uc -> -> 0 `i `uc ]
+"178
+[; ;define_black_box.c: 178:     static char menu_pos;
+[e = F1045 -> -> 0 `i `uc ]
+"179
+[; ;define_black_box.c: 179: 
+[e = _return_time -> -> 5 `i `uc ]
+"180
+[; ;define_black_box.c: 180:     if(reset_flag==0x02)
+}
+[e :U 112 ]
+"182
+[; ;define_black_box.c: 182:         menu_pos=0;
+}
+[e :U 106 ]
+"183
+[; ;define_black_box.c: 183:     }
+[e ) -> -> 5 `i `uc ]
+[e $UE 100  ]
+"184
+[; ;define_black_box.c: 184:     if(key==0x2F && menu_pos < 4)
+[e :UE 100 ]
+}
+"186
+[; ;define_black_box.c: 186:         menu_pos++;
+[v _login_menu `(uc ~T0 @X0 1 ef2`uc`uc ]
+"187
+[; ;define_black_box.c: 187:         clear_screen();
+{
+[e :U _login_menu ]
+"186
+[; ;define_black_box.c: 186:         menu_pos++;
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+"187
+[; ;define_black_box.c: 187:         clear_screen();
+[f ]
+"188
+[; ;define_black_box.c: 188: 
+[v F1051 `uc ~T0 @X0 1 s menu_pos ]
+"190
+[; ;define_black_box.c: 190:     else if(key==0x37 && menu_pos > 0)
+[e $ ! == -> _reset_flag `i -> 2 `i 119  ]
+"191
+[; ;define_black_box.c: 191:     {
+{
+"192
+[; ;define_black_box.c: 192:         menu_pos--;
+[e = F1051 -> -> 0 `i `uc ]
+"193
+[; ;define_black_box.c: 193:         clear_screen();
+}
+[e :U 119 ]
+"194
+[; ;define_black_box.c: 194:     }
+[e $ ! && == -> _key `i -> 47 `i < -> F1051 `i -> 4 `i 120  ]
+"195
+[; ;define_black_box.c: 195: 
+{
+"196
+[; ;define_black_box.c: 196:     if(menu_pos <= 3 )
+[e ++ F1051 -> -> 1 `i `uc ]
+"197
+[; ;define_black_box.c: 197:     {
+[e ( _clear_screen ..  ]
+"199
+[; ;define_black_box.c: 199:         clcd_print(menu[menu_pos],(0x80 + 2));
+}
+[e $U 121  ]
+"200
+[; ;define_black_box.c: 200:         clcd_print(menu[menu_pos+1],(0xC0 + 2));
+[e :U 120 ]
+[e $ ! && == -> _key `i -> 55 `i > -> F1051 `i -> 0 `i 122  ]
+"201
+[; ;define_black_box.c: 201:     }
+{
+"202
+[; ;define_black_box.c: 202:     else if(menu_pos == 4 )
+[e -- F1051 -> -> 1 `i `uc ]
+"203
+[; ;define_black_box.c: 203:     {
+[e ( _clear_screen ..  ]
+"204
+[; ;define_black_box.c: 204:         clcd_print(menu[menu_pos-1],(0x80 + 2));
+}
+[e :U 122 ]
+[e :U 121 ]
+"206
+[; ;define_black_box.c: 206:         clcd_putch('*',(0xC0 + 0));
+[e $ ! <= -> F1051 `i -> 3 `i 123  ]
+"207
+[; ;define_black_box.c: 207:     }
+{
+"208
+[; ;define_black_box.c: 208:     return menu_pos;
+[e ( _clcd_putch (2 , -> -> 42 `ui `uc -> + -> 128 `i -> 0 `i `uc ]
+"209
+[; ;define_black_box.c: 209: }
+[e ( _clcd_print (2 , -> *U + &U _menu * -> F1051 `ux -> -> # *U &U _menu `ui `ux `*Cuc -> + -> 128 `i -> 2 `i `uc ]
+"210
+[; ;define_black_box.c: 210: 
+[e ( _clcd_print (2 , -> *U + &U _menu * -> -> + -> F1051 `i -> 1 `i `ui `ux -> -> # *U &U _menu `ui `ux `*Cuc -> + -> 192 `i -> 2 `i `uc ]
+"211
+[; ;define_black_box.c: 211: void log_car_event(unsigned char *event, unsigned short speed)
+}
+[e $U 124  ]
+"212
+[; ;define_black_box.c: 212: {
+[e :U 123 ]
+[e $ ! == -> F1051 `i -> 4 `i 125  ]
+"213
+[; ;define_black_box.c: 213:     get_time(clock_reg);
+{
+"214
+[; ;define_black_box.c: 214:     strncpy(log,time,6);
+[e ( _clcd_print (2 , -> *U + &U _menu * -> -> - -> F1051 `i -> 1 `i `ui `ux -> -> # *U &U _menu `ui `ux `*Cuc -> + -> 128 `i -> 2 `i `uc ]
+"215
+[; ;define_black_box.c: 215:     strncpy(&log[6],event,2);
+[e ( _clcd_print (2 , -> *U + &U _menu * -> F1051 `ux -> -> # *U &U _menu `ui `ux `*Cuc -> + -> 192 `i -> 2 `i `uc ]
+"216
+[; ;define_black_box.c: 216: 
+[e ( _clcd_putch (2 , -> -> 42 `ui `uc -> + -> 192 `i -> 0 `i `uc ]
+"217
+[; ;define_black_box.c: 217:     log[8]= (speed/10)+'0';
+}
+[e :U 125 ]
+[e :U 124 ]
+"218
+[; ;define_black_box.c: 218:     log[9]= (speed%10)+'0';
+[e ) F1051 ]
+[e $UE 118  ]
+"219
+[; ;define_black_box.c: 219: 
+[e :UE 118 ]
+}
+"221
+[; ;define_black_box.c: 221: }
+[v _log_car_event `(v ~T0 @X0 1 ef2`*uc`us ]
+"222
+[; ;define_black_box.c: 222: 
+{
+[e :U _log_car_event ]
+"221
+[; ;define_black_box.c: 221: }
+[v _event `*uc ~T0 @X0 1 r1 ]
+[v _speed `us ~T0 @X0 1 r2 ]
+"222
+[; ;define_black_box.c: 222: 
+[f ]
+"223
+[; ;define_black_box.c: 223: void log_event()
+[e ( _get_time (1 &U _clock_reg ]
+"224
+[; ;define_black_box.c: 224: {
+[e ( _strncpy (3 , , &U _log -> &U _time `*Cuc -> -> 6 `i `ui ]
+"225
+[; ;define_black_box.c: 225:     int add;
+[e ( _strncpy (3 , , &U *U + &U _log * -> -> -> 6 `i `ui `ux -> -> # *U &U _log `ui `ux -> _event `*Cuc -> -> 2 `i `ui ]
+"227
+[; ;define_black_box.c: 227:     ++pos;
+[e = *U + &U _log * -> -> -> 8 `i `ui `ux -> -> # *U &U _log `ui `ux -> + / -> _speed `ui -> -> 10 `i `ui -> 48 `ui `uc ]
+"228
+[; ;define_black_box.c: 228:     if(pos==10)
+[e = *U + &U _log * -> -> -> 9 `i `ui `ux -> -> # *U &U _log `ui `ux -> + % -> _speed `ui -> -> 10 `i `ui -> 48 `ui `uc ]
+"230
+[; ;define_black_box.c: 230:        pos=0;
+[e ( _log_event ..  ]
+"231
+[; ;define_black_box.c: 231:    }
+[e :UE 126 ]
+}
+"233
+[; ;define_black_box.c: 233: 
+[v _log_event `(v ~T0 @X0 1 ef ]
+"234
+[; ;define_black_box.c: 234:     eeprom_at24c04_str_write(add,log);
+{
+[e :U _log_event ]
+[f ]
+"235
+[; ;define_black_box.c: 235: 
+[v _add `i ~T0 @X0 1 a ]
+"237
+[; ;define_black_box.c: 237:   {
+[e =+ _pos -> -> 1 `i `uc ]
+"238
+[; ;define_black_box.c: 238:        event_count++;
+[e $ ! == -> _pos `i -> 10 `i 128  ]
+"239
+[; ;define_black_box.c: 239:   }
+{
+"240
+[; ;define_black_box.c: 240: 
+[e = _pos -> -> 0 `i `uc ]
+"241
+[; ;define_black_box.c: 241: }
+}
+[e :U 128 ]
+"242
+[; ;define_black_box.c: 242: 
+[e = _add + * -> _pos `i -> 10 `i -> 5 `i ]
+"244
+[; ;define_black_box.c: 244: {
+[e ( _eeprom_at24c04_str_write (2 , -> _add `uc -> &U _log `*uc ]
+"246
+[; ;define_black_box.c: 246: 
+[e $ ! < _event_count -> 10 `i 129  ]
+"247
+[; ;define_black_box.c: 247:     unsigned char vadd,vlog[10],i,index;
+{
+"248
+[; ;define_black_box.c: 248:     key=read_digital_keypad(1);
+[e ++ _event_count -> 1 `i ]
+"249
+[; ;define_black_box.c: 249:     if(reset_flag==0x08)
+}
+[e :U 129 ]
+"251
+[; ;define_black_box.c: 251:         vpos=0;
+[e :UE 127 ]
+}
+"253
+[; ;define_black_box.c: 253:     }
+[v _view_log `(uc ~T0 @X0 1 ef3`uc`uc`uc ]
+"254
+[; ;define_black_box.c: 254:     if(event_count==-1)
+{
+[e :U _view_log ]
+"253
+[; ;define_black_box.c: 253:     }
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+[v _control_flag `uc ~T0 @X0 1 r3 ]
+"254
+[; ;define_black_box.c: 254:     if(event_count==-1)
+[f ]
+"257
+[; ;define_black_box.c: 257:         clcd_print(" No Logs Found ",(0xC0 + 0));
+[v _vadd `uc ~T0 @X0 1 a ]
+[v _vlog `uc ~T0 @X0 -> 10 `i a ]
+[v _i `uc ~T0 @X0 1 a ]
+[v _index `uc ~T0 @X0 1 a ]
+"258
+[; ;define_black_box.c: 258: 
+[e = _key ( _read_digital_keypad (1 -> -> 1 `i `uc ]
+"259
+[; ;define_black_box.c: 259:         if((control_flag==0x08) && (read_digital_keypad(0)==0x37) && wait++>=10)
+[e $ ! == -> _reset_flag `i -> 8 `i 131  ]
+"260
+[; ;define_black_box.c: 260: 
+{
+"261
+[; ;define_black_box.c: 261:         {
+[e = _vpos -> -> 0 `i `ui ]
+"263
+[; ;define_black_box.c: 263:         clear_screen();
+}
+[e :U 131 ]
+"264
+[; ;define_black_box.c: 264:         return 0x04;
+[e $ ! == _event_count -U -> 1 `i 132  ]
+"265
+[; ;define_black_box.c: 265:         }
+{
+"266
+[; ;define_black_box.c: 266:         if((control_flag==0x08) && (read_digital_keypad(0)==0x2F) && wait++>=10)
+[e ( _clcd_print (2 , :s 12C -> + -> 128 `i -> 0 `i `uc ]
+"267
+[; ;define_black_box.c: 267:         {
+[e ( _clcd_print (2 , :s 13C -> + -> 192 `i -> 0 `i `uc ]
+"269
+[; ;define_black_box.c: 269:         clear_screen();
+[e $ ! && && == -> _control_flag `i -> 8 `i == -> ( _read_digital_keypad (1 -> -> 0 `i `uc `i -> 55 `i >= -> ++ _wait -> -> 1 `i `uc `i -> 10 `i 133  ]
+"271
+[; ;define_black_box.c: 271:         }
+{
+"272
+[; ;define_black_box.c: 272:     }
+[e = _wait -> -> 0 `i `uc ]
+"273
+[; ;define_black_box.c: 273:     else
+[e ( _clear_screen ..  ]
+"274
+[; ;define_black_box.c: 274:     {
+[e ) -> -> 4 `i `uc ]
+[e $UE 130  ]
+"275
+[; ;define_black_box.c: 275: 
+}
+[e :U 133 ]
+"276
+[; ;define_black_box.c: 276:         if(key==0x37 && vpos > 0 )
+[e $ ! && && == -> _control_flag `i -> 8 `i == -> ( _read_digital_keypad (1 -> -> 0 `i `uc `i -> 47 `i >= -> ++ _wait -> -> 1 `i `uc `i -> 10 `i 134  ]
+"277
+[; ;define_black_box.c: 277:         {
+{
+"278
+[; ;define_black_box.c: 278:             vpos--;
+[e = _wait -> -> 0 `i `uc ]
+"279
+[; ;define_black_box.c: 279:             clear_screen();
+[e ( _clear_screen ..  ]
+"280
+[; ;define_black_box.c: 280: 
+[e ) -> -> 1 `i `uc ]
+[e $UE 130  ]
+"281
+[; ;define_black_box.c: 281: 
+}
+[e :U 134 ]
+"282
+[; ;define_black_box.c: 282:         }
+}
+[e $U 135  ]
+"283
+[; ;define_black_box.c: 283:         else if(key==0x2F && vpos < event_count)
+[e :U 132 ]
+"284
+[; ;define_black_box.c: 284:         {
+{
+"286
+[; ;define_black_box.c: 286:             clear_screen();
+[e $ ! && == -> _key `i -> 55 `i > _vpos -> -> 0 `i `ui 136  ]
+"287
+[; ;define_black_box.c: 287: 
+{
+"288
+[; ;define_black_box.c: 288: 
+[e -- _vpos -> -> 1 `i `ui ]
+"289
+[; ;define_black_box.c: 289:         }
+[e ( _clear_screen ..  ]
+"292
+[; ;define_black_box.c: 292:             vpos=0;
+}
+[e $U 137  ]
+"293
+[; ;define_black_box.c: 293:         }
+[e :U 136 ]
+[e $ ! && == -> _key `i -> 47 `i < _vpos -> _event_count `ui 138  ]
+"294
+[; ;define_black_box.c: 294:         vadd = (vpos*10)+5;
+{
+"295
+[; ;define_black_box.c: 295: 
+[e ++ _vpos -> -> 1 `i `ui ]
+"296
+[; ;define_black_box.c: 296: 
+[e ( _clear_screen ..  ]
+"299
+[; ;define_black_box.c: 299:         for(i=0;i<10;i++)
+}
+[e $U 139  ]
+"300
+[; ;define_black_box.c: 300:         {
+[e :U 138 ]
+[e $ ! || > _vpos -> -> 9 `i `ui < _vpos -> -> 1 `i `ui 140  ]
+"301
+[; ;define_black_box.c: 301:             vlog[i]=eeprom_at24c04_random_read(vadd+i);
+{
+"302
+[; ;define_black_box.c: 302:         }
+[e = _vpos -> -> 0 `i `ui ]
+"303
+[; ;define_black_box.c: 303:         clcd_putch(vpos+'0',(0xC0 + 0));
+}
+[e :U 140 ]
+[e :U 139 ]
+[e :U 137 ]
+"304
+[; ;define_black_box.c: 304:         clcd_putch('\0',(0xC0 + 1));
+[e = _vadd -> + * _vpos -> -> 10 `i `ui -> -> 5 `i `ui `uc ]
+"308
+[; ;define_black_box.c: 308:         clcd_putch(vlog[2],(0xC0 + 5));
+[e ( _clcd_print (2 , :s 14C -> + -> 128 `i -> 0 `i `uc ]
+"309
+[; ;define_black_box.c: 309:         clcd_putch(vlog[3],(0xC0 + 6));
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `i -> 10 `i 141  ]
+[e $U 142  ]
+[e :U 141 ]
+"310
+[; ;define_black_box.c: 310:         clcd_putch(':',(0xC0 + 7));
+{
+"311
+[; ;define_black_box.c: 311:         clcd_putch(vlog[4],(0xC0 + 8));
+[e = *U + &U _vlog * -> _i `ux -> -> # *U &U _vlog `ui `ux ( _eeprom_at24c04_random_read (1 -> + -> _vadd `i -> _i `i `uc ]
+"312
+[; ;define_black_box.c: 312:         clcd_putch(vlog[5],(0xC0 + 9));
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `i -> 10 `i 141  ]
+[e :U 142 ]
+}
+"313
+[; ;define_black_box.c: 313:          clcd_putch('\0',(0xC0 + 10));
+[e ( _clcd_putch (2 , -> + _vpos -> 48 `ui `uc -> + -> 192 `i -> 0 `i `uc ]
+"314
+[; ;define_black_box.c: 314:         clcd_putch(vlog[6],(0xC0 + 11));
+[e ( _clcd_putch (2 , -> -> 0 `ui `uc -> + -> 192 `i -> 1 `i `uc ]
+"315
+[; ;define_black_box.c: 315:         clcd_putch(vlog[7],(0xC0 + 12));
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 0 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 2 `i `uc ]
+"316
+[; ;define_black_box.c: 316:          clcd_putch('\0',(0xC0 + 13));
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 1 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 3 `i `uc ]
+"317
+[; ;define_black_box.c: 317:         clcd_putch(vlog[8],(0xC0 + 14));
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 192 `i -> 4 `i `uc ]
+"318
+[; ;define_black_box.c: 318:         clcd_putch(vlog[9],(0xC0 + 15));
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 2 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 5 `i `uc ]
+"319
+[; ;define_black_box.c: 319:         _delay((unsigned long)((200)*(20000000/4000.0)));
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 3 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 6 `i `uc ]
+"320
+[; ;define_black_box.c: 320:     }
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 192 `i -> 7 `i `uc ]
+"321
+[; ;define_black_box.c: 321:        if((control_flag==0x08) && (read_digital_keypad(0)==0x37) && wait++>=15)
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 4 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 8 `i `uc ]
+"322
+[; ;define_black_box.c: 322: 
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 5 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 9 `i `uc ]
+"323
+[; ;define_black_box.c: 323:         {
+[e ( _clcd_putch (2 , -> -> 0 `ui `uc -> + -> 192 `i -> 10 `i `uc ]
+"324
+[; ;define_black_box.c: 324:         wait=0;
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 6 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 11 `i `uc ]
+"325
+[; ;define_black_box.c: 325:         clear_screen();
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 7 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 12 `i `uc ]
+"326
+[; ;define_black_box.c: 326:         return 0x04;
+[e ( _clcd_putch (2 , -> -> 0 `ui `uc -> + -> 192 `i -> 13 `i `uc ]
+"327
+[; ;define_black_box.c: 327:         }
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 8 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 14 `i `uc ]
+"328
+[; ;define_black_box.c: 328:         if((control_flag==0x08) && (read_digital_keypad(0)==0x2F) && wait++>=15)
+[e ( _clcd_putch (2 , -> *U + &U _vlog * -> -> -> 9 `i `ui `ux -> -> # *U &U _vlog `ui `ux `uc -> + -> 192 `i -> 15 `i `uc ]
+"329
+[; ;define_black_box.c: 329:         {
+[e ( __delay (1 -> * -> -> 200 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"330
+[; ;define_black_box.c: 330:         wait=0;
+}
+[e :U 135 ]
+"331
+[; ;define_black_box.c: 331:         clear_screen();
+[e $ ! && && == -> _control_flag `i -> 8 `i == -> ( _read_digital_keypad (1 -> -> 0 `i `uc `i -> 55 `i >= -> ++ _wait -> -> 1 `i `uc `i -> 15 `i 144  ]
+"333
+[; ;define_black_box.c: 333:         }
+{
+"334
+[; ;define_black_box.c: 334: 
+[e = _wait -> -> 0 `i `uc ]
+"335
+[; ;define_black_box.c: 335: 
+[e ( _clear_screen ..  ]
+"336
+[; ;define_black_box.c: 336: }
+[e ) -> -> 4 `i `uc ]
+[e $UE 130  ]
+"337
+[; ;define_black_box.c: 337: 
+}
+[e :U 144 ]
+"338
+[; ;define_black_box.c: 338: char clear_log(unsigned char reset_flag)
+[e $ ! && && == -> _control_flag `i -> 8 `i == -> ( _read_digital_keypad (1 -> -> 0 `i `uc `i -> 47 `i >= -> ++ _wait -> -> 1 `i `uc `i -> 15 `i 145  ]
+"339
+[; ;define_black_box.c: 339: {
+{
+"340
+[; ;define_black_box.c: 340:     clear_screen();
+[e = _wait -> -> 0 `i `uc ]
+"341
+[; ;define_black_box.c: 341:     clcd_print("  LOGS CLEARED  ",(0x80 + 0));
+[e ( _clear_screen ..  ]
+"342
+[; ;define_black_box.c: 342:     clcd_print("  SUCCESSFULLY  ",(0xC0 + 0));
+[e ) -> -> 1 `i `uc ]
+[e $UE 130  ]
+"343
+[; ;define_black_box.c: 343:     return_time=5;
+}
+[e :U 145 ]
+"346
+[; ;define_black_box.c: 346:     {
+[e :UE 130 ]
+}
+"348
+[; ;define_black_box.c: 348:         clcd_print("  LOGS CLEARED  ",(0x80 + 0));
+[v _clear_log `(uc ~T0 @X0 1 ef1`uc ]
+"349
+[; ;define_black_box.c: 349:         clcd_print("  SUCCESSFULLY  ",(0xC0 + 0));
+{
+[e :U _clear_log ]
+"348
+[; ;define_black_box.c: 348:         clcd_print("  LOGS CLEARED  ",(0x80 + 0));
+[v _reset_flag `uc ~T0 @X0 1 r1 ]
+"349
+[; ;define_black_box.c: 349:         clcd_print("  SUCCESSFULLY  ",(0xC0 + 0));
+[f ]
+"350
+[; ;define_black_box.c: 350:     }
+[e ( _clear_screen ..  ]
+"351
+[; ;define_black_box.c: 351:     if(reset_flag==0x04)
+[e ( _clcd_print (2 , :s 15C -> + -> 128 `i -> 0 `i `uc ]
+"352
+[; ;define_black_box.c: 352:     {
+[e ( _clcd_print (2 , :s 16C -> + -> 192 `i -> 0 `i `uc ]
+"353
+[; ;define_black_box.c: 353:         vpos=-1;
+[e = _return_time -> -> 5 `i `uc ]
+"354
+[; ;define_black_box.c: 354:         pos=-1;
+[e = _TMR2ON -> -> 1 `i `b ]
+"355
+[; ;define_black_box.c: 355:         event_count=-1;
+[e $U 147  ]
+[e :U 148 ]
+"356
+[; ;define_black_box.c: 356:         return 0x11;
+{
+"358
+[; ;define_black_box.c: 358:     return 0x22;
+[e ( _clcd_print (2 , :s 17C -> + -> 128 `i -> 0 `i `uc ]
+"359
+[; ;define_black_box.c: 359: }
+[e ( _clcd_print (2 , :s 18C -> + -> 192 `i -> 0 `i `uc ]
+"360
+[; ;define_black_box.c: 360: 
+}
+[e :U 147 ]
+"355
+[; ;define_black_box.c: 355:         event_count=-1;
+[e $ != -> _return_time `i -> 0 `i 148  ]
+[e :U 149 ]
+"361
+[; ;define_black_box.c: 361: char download_log(void)
+[e $ ! == -> _reset_flag `i -> 4 `i 150  ]
+"362
+[; ;define_black_box.c: 362: {
+{
+"363
+[; ;define_black_box.c: 363:     init_uart(9600);
+[e = _vpos -> -U -> 1 `i `ui ]
+"364
+[; ;define_black_box.c: 364:     unsigned char i,upos=0,uadd,vlog[10],index=0;
+[e = _pos -> -U -> 1 `i `uc ]
+"365
+[; ;define_black_box.c: 365:     if(event_count==-1)
+[e = _event_count -U -> 1 `i ]
+"366
+[; ;define_black_box.c: 366:     {
+[e ) -> -> 17 `i `uc ]
+[e $UE 146  ]
+"367
+[; ;define_black_box.c: 367:         clcd_print("# TIME     E  SP",(0x80 + 0));
+}
+[e :U 150 ]
+"368
+[; ;define_black_box.c: 368:         clcd_print(" No Logs Found ",(0xC0 + 0));
+[e ) -> -> 34 `i `uc ]
+[e $UE 146  ]
+"369
+[; ;define_black_box.c: 369:     }
+[e :UE 146 ]
+}
+"371
+[; ;define_black_box.c: 371:     {
+[v _download_log `(uc ~T0 @X0 1 ef ]
+"372
+[; ;define_black_box.c: 372:         if(upos>9 || upos<1)
+{
+[e :U _download_log ]
+[f ]
+"373
+[; ;define_black_box.c: 373:         {
+[e ( _init_uart (1 -> -> -> 9600 `i `l `ul ]
+"374
+[; ;define_black_box.c: 374:             upos=0;
+[v _i `uc ~T0 @X0 1 a ]
+[v _upos `uc ~T0 @X0 1 a ]
+[e = _upos -> -> 0 `i `uc ]
+[v _uadd `uc ~T0 @X0 1 a ]
+[v _vlog `uc ~T0 @X0 -> 10 `i a ]
+[v _index `uc ~T0 @X0 1 a ]
+[e = _index -> -> 0 `i `uc ]
+"375
+[; ;define_black_box.c: 375:         }
+[e $ ! == _event_count -U -> 1 `i 152  ]
+"376
+[; ;define_black_box.c: 376: 
+{
+"377
+[; ;define_black_box.c: 377: 
+[e ( _clcd_print (2 , :s 19C -> + -> 128 `i -> 0 `i `uc ]
+"378
+[; ;define_black_box.c: 378: 
+[e ( _clcd_print (2 , :s 20C -> + -> 192 `i -> 0 `i `uc ]
+"379
+[; ;define_black_box.c: 379: 
+}
+[e $U 153  ]
+"380
+[; ;define_black_box.c: 380:         clcd_print("# TIME     E  SP",(0x80 + 0));
+[e :U 152 ]
+"381
+[; ;define_black_box.c: 381:         clcd_print("UART",(0xC0 + 4));
+{
+"382
+[; ;define_black_box.c: 382: 
+[e $ ! || > -> _upos `i -> 9 `i < -> _upos `i -> 1 `i 154  ]
+"383
+[; ;define_black_box.c: 383: 
+{
+"384
+[; ;define_black_box.c: 384:   puts("Logs :");
+[e = _upos -> -> 0 `i `uc ]
+"385
+[; ;define_black_box.c: 385:   putchar('\n');
+}
+[e :U 154 ]
+"390
+[; ;define_black_box.c: 390:   putchar('\n');
+[e ( _clcd_print (2 , :s 21C -> + -> 128 `i -> 0 `i `uc ]
+"391
+[; ;define_black_box.c: 391:         for(upos=0;upos<event_count;upos++)
+[e ( _clcd_print (2 , :s 22C -> + -> 192 `i -> 4 `i `uc ]
+"394
+[; ;define_black_box.c: 394:             for(i=0;i<10;i++)
+[e ( _puts (1 :s 23C ]
+"395
+[; ;define_black_box.c: 395:             {
+[e ( _putchar (1 -> -> 10 `ui `uc ]
+"396
+[; ;define_black_box.c: 396:                 vlog[i]=eeprom_at24c04_random_read(uadd+i);
+[e ( _putchar (1 -> -> 10 `ui `uc ]
+"397
+[; ;define_black_box.c: 397:             }
+[e ( _putchar (1 -> -> 13 `ui `uc ]
+"398
+[; ;define_black_box.c: 398:             putchar(upos+'0');
+[e ( _puts (1 :s 24C ]
+"399
+[; ;define_black_box.c: 399:             putchar(' ');
+[e ( _putchar (1 -> -> 10 `ui `uc ]
+"400
+[; ;define_black_box.c: 400:             putchar(vlog[0]);
+[e ( _putchar (1 -> -> 10 `ui `uc ]
+"401
+[; ;define_black_box.c: 401:             putchar(vlog[1]);
+{
+[e = _upos -> -> 0 `i `uc ]
+[e $U 158  ]
+[e :U 155 ]
+"402
+[; ;define_black_box.c: 402:             putchar(':');
+{
+"403
+[; ;define_black_box.c: 403:             putchar(vlog[2]);
+[e = _uadd -> + * -> _upos `i -> 10 `i -> 5 `i `uc ]
+"404
+[; ;define_black_box.c: 404:             putchar(vlog[3]);
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `i -> 10 `i 159  ]
+[e $U 160  ]
+[e :U 159 ]
+"405
+[; ;define_black_box.c: 405:             putchar(':');
+{
+"406
+[; ;define_black_box.c: 406:             putchar(vlog[4]);
+[e = *U + &U _vlog * -> _i `ux -> -> # *U &U _vlog `ui `ux ( _eeprom_at24c04_random_read (1 -> + -> _uadd `i -> _i `i `uc ]
+"407
+[; ;define_black_box.c: 407:             putchar(vlog[5]);
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `i -> 10 `i 159  ]
+[e :U 160 ]
+}
+"408
+[; ;define_black_box.c: 408:              putchar(' ');
+[e ( _putchar (1 -> + -> _upos `ui -> 48 `ui `uc ]
+"409
+[; ;define_black_box.c: 409:             putchar(vlog[6]);
+[e ( _putchar (1 -> -> 32 `ui `uc ]
+"410
+[; ;define_black_box.c: 410:             putchar(vlog[7]);
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 0 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"411
+[; ;define_black_box.c: 411:              putchar(' ');
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 1 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"412
+[; ;define_black_box.c: 412:             putchar(vlog[8]);
+[e ( _putchar (1 -> -> 58 `ui `uc ]
+"413
+[; ;define_black_box.c: 413:             putchar(vlog[9]);
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 2 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"414
+[; ;define_black_box.c: 414:             putchar('\n');
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 3 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"415
+[; ;define_black_box.c: 415:             putchar('\r');
+[e ( _putchar (1 -> -> 58 `ui `uc ]
+"416
+[; ;define_black_box.c: 416: 
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 4 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"417
+[; ;define_black_box.c: 417:             _delay((unsigned long)((100)*(20000000/4000.0)));
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 5 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"418
+[; ;define_black_box.c: 418:         }
+[e ( _putchar (1 -> -> 32 `ui `uc ]
+"419
+[; ;define_black_box.c: 419:         return_time=5;
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 6 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"420
+[; ;define_black_box.c: 420:         TMR2ON=1;
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 7 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"421
+[; ;define_black_box.c: 421:         while(return_time)
+[e ( _putchar (1 -> -> 32 `ui `uc ]
+"422
+[; ;define_black_box.c: 422:         {
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 8 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"423
+[; ;define_black_box.c: 423: 
+[e ( _putchar (1 *U + &U _vlog * -> -> -> 9 `i `ui `ux -> -> # *U &U _vlog `ui `ux ]
+"424
+[; ;define_black_box.c: 424:         clcd_print(" LOGS DOWNLOAD  ",(0x80 + 0));
+[e ( _putchar (1 -> -> 10 `ui `uc ]
+"425
+[; ;define_black_box.c: 425:         clcd_print("  SUCCESSFUL  ",(0xC0 + 0));
+[e ( _putchar (1 -> -> 13 `ui `uc ]
+"427
+[; ;define_black_box.c: 427: 
+[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"428
+[; ;define_black_box.c: 428:     return 0x11;
+}
+[e ++ _upos -> -> 1 `i `uc ]
+[e :U 158 ]
+[e $ < -> _upos `i _event_count 155  ]
+[e :U 156 ]
+}
+"429
+[; ;define_black_box.c: 429:     }
+[e = _return_time -> -> 5 `i `uc ]
+"430
+[; ;define_black_box.c: 430: }
+[e = _TMR2ON -> -> 1 `i `b ]
+"431
+[; ;define_black_box.c: 431: 
+[e $U 162  ]
+[e :U 163 ]
+"432
+[; ;define_black_box.c: 432: char reset_pass(unsigned char key,unsigned char reset_flag)
+{
+"434
+[; ;define_black_box.c: 434: 
+[e ( _clcd_print (2 , :s 25C -> + -> 128 `i -> 0 `i `uc ]
+"435
+[; ;define_black_box.c: 435:         static unsigned int i;
+[e ( _clcd_print (2 , :s 26C -> + -> 192 `i -> 0 `i `uc ]
+"436
+[; ;define_black_box.c: 436:     static char change_pass[4];
+}
+[e :U 162 ]
+"431
+[; ;define_black_box.c: 431: 
+[e $ != -> _return_time `i -> 0 `i 163  ]
+[e :U 164 ]
+"438
+[; ;define_black_box.c: 438: 
+[e ) -> -> 17 `i `uc ]
+[e $UE 151  ]
+"439
+[; ;define_black_box.c: 439:      clcd_write((0xC0 + 6),0);
+}
+[e :U 153 ]
+"440
+[; ;define_black_box.c: 440: 
+[e :UE 151 ]
+}
+"442
+[; ;define_black_box.c: 442: 
+[v _reset_pass `(uc ~T0 @X0 1 ef2`uc`uc ]
+"443
+[; ;define_black_box.c: 443:     if(reset_flag==0x01)
+{
+[e :U _reset_pass ]
+"442
+[; ;define_black_box.c: 442: 
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+"443
+[; ;define_black_box.c: 443:     if(reset_flag==0x01)
+[f ]
+"445
+[; ;define_black_box.c: 445:         i=0,pass_change=0;
+[v F1076 `ui ~T0 @X0 1 s i ]
+"446
+[; ;define_black_box.c: 446:         return_time=5;
+[v F1077 `uc ~T0 @X0 -> 4 `i s change_pass ]
+"449
+[; ;define_black_box.c: 449:         change_pass[2]='\0';
+[e ( _clcd_write (2 , -> + -> 192 `i -> 6 `i `uc -> -> 0 `i `uc ]
+"453
+[; ;define_black_box.c: 453: 
+[e $ ! == -> _reset_flag `i -> 1 `i 166  ]
+"454
+[; ;define_black_box.c: 454: 
+{
+"455
+[; ;define_black_box.c: 455:      if(i<4)
+[e ; = F1076 -> -> 0 `i `ui = _pass_change -> -> 0 `i `uc ]
+"456
+[; ;define_black_box.c: 456:      {
+[e = _return_time -> -> 5 `i `uc ]
+"457
+[; ;define_black_box.c: 457:          clcd_print("ENTER NEW PASS:",(0x80 + 0));
+[e = *U + &U F1077 * -> -> -> 0 `i `ui `ux -> -> # *U &U F1077 `ui `ux -> -> 0 `ui `uc ]
+"458
+[; ;define_black_box.c: 458:      }
+[e = *U + &U F1077 * -> -> -> 1 `i `ui `ux -> -> # *U &U F1077 `ui `ux -> -> 0 `ui `uc ]
+"459
+[; ;define_black_box.c: 459:         if(key==0x37 )
+[e = *U + &U F1077 * -> -> -> 2 `i `ui `ux -> -> # *U &U F1077 `ui `ux -> -> 0 `ui `uc ]
+"460
+[; ;define_black_box.c: 460:         {
+[e = *U + &U F1077 * -> -> -> 3 `i `ui `ux -> -> # *U &U F1077 `ui `ux -> -> 0 `ui `uc ]
+"461
+[; ;define_black_box.c: 461:             change_pass[i]='0';
+[e = _key -> -> 63 `i `uc ]
+"462
+[; ;define_black_box.c: 462:             clcd_putch('*',(0xC0 + 6 + i));
+}
+[e :U 166 ]
+"465
+[; ;define_black_box.c: 465:             if(i==4)
+[e $ ! < F1076 -> -> 4 `i `ui 167  ]
+"466
+[; ;define_black_box.c: 466:             clear_screen();
+{
+"467
+[; ;define_black_box.c: 467:         }
+[e ( _clcd_print (2 , :s 27C -> + -> 128 `i -> 0 `i `uc ]
+"468
+[; ;define_black_box.c: 468: 
+}
+[e :U 167 ]
+"469
+[; ;define_black_box.c: 469:         else if(key==0x2F )
+[e $ ! == -> _key `i -> 55 `i 168  ]
+"470
+[; ;define_black_box.c: 470:         {
+{
+"471
+[; ;define_black_box.c: 471:             change_pass[i]='1';
+[e = *U + &U F1077 * -> F1076 `ux -> -> # *U &U F1077 `ui `ux -> -> 48 `ui `uc ]
+"472
+[; ;define_black_box.c: 472:             clcd_putch('*',(0xC0 + 6 + i));
+[e ( _clcd_putch (2 , -> -> 42 `ui `uc -> + -> + -> 192 `i -> 6 `i `ui F1076 `uc ]
+"473
+[; ;define_black_box.c: 473:             i++;
+[e ++ F1076 -> -> 1 `i `ui ]
+"474
+[; ;define_black_box.c: 474:             return_time=5;
+[e = _return_time -> -> 5 `i `uc ]
+"475
+[; ;define_black_box.c: 475:             if(i==4)
+[e $ ! == F1076 -> -> 4 `i `ui 169  ]
+"476
+[; ;define_black_box.c: 476:             clear_screen();
+[e ( _clear_screen ..  ]
+[e :U 169 ]
+"477
+[; ;define_black_box.c: 477:         }
+}
+[e $U 170  ]
+"479
+[; ;define_black_box.c: 479:         {
+[e :U 168 ]
+[e $ ! == -> _key `i -> 47 `i 171  ]
+"480
+[; ;define_black_box.c: 480:             clear_screen();
+{
+"481
+[; ;define_black_box.c: 481:             change_pass[4]='\0';
+[e = *U + &U F1077 * -> F1076 `ux -> -> # *U &U F1077 `ui `ux -> -> 49 `ui `uc ]
+"482
+[; ;define_black_box.c: 482:             i++;
+[e ( _clcd_putch (2 , -> -> 42 `ui `uc -> + -> + -> 192 `i -> 6 `i `ui F1076 `uc ]
+"483
+[; ;define_black_box.c: 483:             strncpy(sys_pass,change_pass,4);
+[e ++ F1076 -> -> 1 `i `ui ]
+"484
+[; ;define_black_box.c: 484:             if(strncmp(change_pass,sys_pass,4)==0)
+[e = _return_time -> -> 5 `i `uc ]
+"485
+[; ;define_black_box.c: 485:             {
+[e $ ! == F1076 -> -> 4 `i `ui 172  ]
+"486
+[; ;define_black_box.c: 486:                 clear_screen();
+[e ( _clear_screen ..  ]
+[e :U 172 ]
+"487
+[; ;define_black_box.c: 487:                 clcd_print("#PASSWORD  ",(0x80 + 0));
+}
+[e :U 171 ]
+[e :U 170 ]
+"488
+[; ;define_black_box.c: 488:                 clcd_print(sys_pass,(0xC0 + 3));
+[e $ ! == F1076 -> -> 4 `i `ui 173  ]
+"489
+[; ;define_black_box.c: 489:                 clcd_print(change_pass,(0xC0 + 9));
+{
+"490
+[; ;define_black_box.c: 490:             pass_change=1;
+[e ( _clear_screen ..  ]
+"491
+[; ;define_black_box.c: 491:             _delay((unsigned long)((1500)*(20000000/4000.0)));
+[e = *U + &U F1077 * -> -> -> 4 `i `ui `ux -> -> # *U &U F1077 `ui `ux -> -> 0 `ui `uc ]
+"492
+[; ;define_black_box.c: 492: 
+[e ++ F1076 -> -> 1 `i `ui ]
+"493
+[; ;define_black_box.c: 493:             }
+[e ( _strncpy (3 , , &U _sys_pass -> &U F1077 `*Cuc -> -> 4 `i `ui ]
+"494
+[; ;define_black_box.c: 494:         if(pass_change==1)
+[e $ ! == ( _strncmp (3 , , -> &U F1077 `*Cuc -> &U _sys_pass `*Cuc -> -> 4 `i `ui -> 0 `i 174  ]
+"495
+[; ;define_black_box.c: 495:         {
+{
+"496
+[; ;define_black_box.c: 496:             return_time=5;
+[e ( _clear_screen ..  ]
+"497
+[; ;define_black_box.c: 497:             TMR2ON=1;
+[e ( _clcd_print (2 , :s 28C -> + -> 128 `i -> 0 `i `uc ]
+"498
+[; ;define_black_box.c: 498:             while(return_time)
+[e ( _clcd_print (2 , -> &U _sys_pass `*Cuc -> + -> 192 `i -> 3 `i `uc ]
+"499
+[; ;define_black_box.c: 499:             {
+[e ( _clcd_print (2 , -> &U F1077 `*Cuc -> + -> 192 `i -> 9 `i `uc ]
+"500
+[; ;define_black_box.c: 500:                 clcd_print(" PASS CHANGED ",(0x80 + 1));
+[e = _pass_change -> -> 1 `i `uc ]
+"501
+[; ;define_black_box.c: 501:                 clcd_print(" SUCCESSFULLY ",(0xC0 + 1));
+[e ( __delay (1 -> * -> -> 1500 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"503
+[; ;define_black_box.c: 503:             }
+}
+[e :U 174 ]
+"504
+[; ;define_black_box.c: 504:             return 0x11;
+[e $ ! == -> _pass_change `i -> 1 `i 175  ]
+"505
+[; ;define_black_box.c: 505:         }
+{
+"506
+[; ;define_black_box.c: 506:     }
+[e = _return_time -> -> 5 `i `uc ]
+"507
+[; ;define_black_box.c: 507: }
+[e = _TMR2ON -> -> 1 `i `b ]
+"508
+[; ;define_black_box.c: 508: 
+[e $U 176  ]
+[e :U 177 ]
+"509
+[; ;define_black_box.c: 509: char reset_time(unsigned char key,unsigned char reset_flag)
+{
+"510
+[; ;define_black_box.c: 510: {
+[e ( _clcd_print (2 , :s 29C -> + -> 128 `i -> 1 `i `uc ]
+"511
+[; ;define_black_box.c: 511:     static unsigned int new_time[3];
+[e ( _clcd_print (2 , :s 30C -> + -> 192 `i -> 1 `i `uc ]
+"513
+[; ;define_black_box.c: 513:     unsigned char mask, time_flag=0;
+}
+[e :U 176 ]
+"508
+[; ;define_black_box.c: 508: 
+[e $ != -> _return_time `i -> 0 `i 177  ]
+[e :U 178 ]
+"514
+[; ;define_black_box.c: 514:     if(reset_flag==0x10)
+[e ) -> -> 17 `i `uc ]
+[e $UE 165  ]
+"515
+[; ;define_black_box.c: 515:     {
+}
+[e :U 175 ]
+"516
+[; ;define_black_box.c: 516:         new_time[0]=(time[0]-'0')*10+(time[1]-'0');
+}
+[e :U 173 ]
+"517
+[; ;define_black_box.c: 517: 
+[e :UE 165 ]
+}
+"519
+[; ;define_black_box.c: 519: 
+[v _reset_time `(uc ~T0 @X0 1 ef2`uc`uc ]
+"520
+[; ;define_black_box.c: 520:             new_time[2]=(time[4]-'0')*10+(time[5]-'0');
+{
+[e :U _reset_time ]
+"519
+[; ;define_black_box.c: 519: 
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+"520
+[; ;define_black_box.c: 520:             new_time[2]=(time[4]-'0')*10+(time[5]-'0');
+[f ]
+"521
+[; ;define_black_box.c: 521: 
+[v F1081 `ui ~T0 @X0 -> 3 `i s new_time ]
+"522
+[; ;define_black_box.c: 522:         clcd_print("Time (HH:MM:SS)",(0x80 + 0));
+[v F1082 `uc ~T0 @X0 1 s modify ]
+[v F1083 `uc ~T0 @X0 1 s blinking ]
+[i F1083
+-> -> 1 `i `uc
+]
+[v F1084 `uc ~T0 @X0 1 s count ]
+"523
+[; ;define_black_box.c: 523:         key = 0x3F;
+[v _mask `uc ~T0 @X0 1 a ]
+[v _time_flag `uc ~T0 @X0 1 a ]
+[e = _time_flag -> -> 0 `i `uc ]
+"524
+[; ;define_black_box.c: 524:     }
+[e $ ! == -> _reset_flag `i -> 16 `i 180  ]
+"525
+[; ;define_black_box.c: 525: 
+{
+"526
+[; ;define_black_box.c: 526:     if(key==0x37)
+[e = *U + &U F1081 * -> -> -> 0 `i `ui `ux -> -> # *U &U F1081 `ui `ux + * - -> *U + &U _time * -> -> -> 0 `i `ui `ux -> -> # *U &U _time `ui `ux `ui -> 48 `ui -> -> 10 `i `ui - -> *U + &U _time * -> -> -> 1 `i `ui `ux -> -> # *U &U _time `ui `ux `ui -> 48 `ui ]
+"528
+[; ;define_black_box.c: 528:         if(modify==0)
+[e = *U + &U F1081 * -> -> -> 1 `i `ui `ux -> -> # *U &U F1081 `ui `ux + * - -> *U + &U _time * -> -> -> 2 `i `ui `ux -> -> # *U &U _time `ui `ux `ui -> 48 `ui -> -> 10 `i `ui - -> *U + &U _time * -> -> -> 3 `i `ui `ux -> -> # *U &U _time `ui `ux `ui -> 48 `ui ]
+"530
+[; ;define_black_box.c: 530:             new_time[modify]++;
+[e = *U + &U F1081 * -> -> -> 2 `i `ui `ux -> -> # *U &U F1081 `ui `ux + * - -> *U + &U _time * -> -> -> 4 `i `ui `ux -> -> # *U &U _time `ui `ux `ui -> 48 `ui -> -> 10 `i `ui - -> *U + &U _time * -> -> -> 5 `i `ui `ux -> -> # *U &U _time `ui `ux `ui -> 48 `ui ]
+"532
+[; ;define_black_box.c: 532:             {
+[e ( _clcd_print (2 , :s 31C -> + -> 128 `i -> 0 `i `uc ]
+"533
+[; ;define_black_box.c: 533:                 new_time[modify]=0;
+[e = _key -> -> 63 `i `uc ]
+"534
+[; ;define_black_box.c: 534:             }
+}
+[e :U 180 ]
+"536
+[; ;define_black_box.c: 536:         else if(modify==1)
+[e $ ! == -> _key `i -> 55 `i 181  ]
+"537
+[; ;define_black_box.c: 537:         {
+{
+"538
+[; ;define_black_box.c: 538:             new_time[modify]++;
+[e $ ! == -> F1082 `i -> 0 `i 182  ]
+"539
+[; ;define_black_box.c: 539:             if(new_time[modify]>59)
+{
+"540
+[; ;define_black_box.c: 540:             {
+[e ++ *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 1 `i `ui ]
+"541
+[; ;define_black_box.c: 541:                 new_time[modify]=0;
+[e $ ! > *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 23 `i `ui 183  ]
+"542
+[; ;define_black_box.c: 542:             }
+{
+"543
+[; ;define_black_box.c: 543:         }
+[e = *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 0 `i `ui ]
+"544
+[; ;define_black_box.c: 544:         else if(modify==2)
+}
+[e :U 183 ]
+"545
+[; ;define_black_box.c: 545:         {
+}
+[e $U 184  ]
+"546
+[; ;define_black_box.c: 546:             new_time[modify]++;
+[e :U 182 ]
+[e $ ! == -> F1082 `i -> 1 `i 185  ]
+"547
+[; ;define_black_box.c: 547:             if(new_time[modify]>59)
+{
+"548
+[; ;define_black_box.c: 548:             {
+[e ++ *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 1 `i `ui ]
+"549
+[; ;define_black_box.c: 549:                 new_time[modify]=0;
+[e $ ! > *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 59 `i `ui 186  ]
+"550
+[; ;define_black_box.c: 550:             }
+{
+"551
+[; ;define_black_box.c: 551:         }
+[e = *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 0 `i `ui ]
+"552
+[; ;define_black_box.c: 552:     }
+}
+[e :U 186 ]
+"553
+[; ;define_black_box.c: 553:     if(key==0x2F)
+}
+[e $U 187  ]
+"554
+[; ;define_black_box.c: 554:     {
+[e :U 185 ]
+[e $ ! == -> F1082 `i -> 2 `i 188  ]
+"555
+[; ;define_black_box.c: 555:         if(modify++>1)
+{
+"556
+[; ;define_black_box.c: 556:         { modify=0; }
+[e ++ *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 1 `i `ui ]
+"557
+[; ;define_black_box.c: 557:     }
+[e $ ! > *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 59 `i `ui 189  ]
+"558
+[; ;define_black_box.c: 558:     if(key==0x1F)
+{
+"559
+[; ;define_black_box.c: 559:     {
+[e = *U + &U F1081 * -> F1082 `ux -> -> # *U &U F1081 `ui `ux -> -> 0 `i `ui ]
+"560
+[; ;define_black_box.c: 560:             get_time(clock_reg);
+}
+[e :U 189 ]
+"561
+[; ;define_black_box.c: 561:    mask = ((new_time[0] / 10 ) << 4 ) | new_time[0] % 10 ;
+}
+[e :U 188 ]
+[e :U 187 ]
+[e :U 184 ]
+"562
+[; ;define_black_box.c: 562:    clock_reg[0] = (clock_reg[0] & 0xc0) | mask ;
+}
+[e :U 181 ]
+"563
+[; ;define_black_box.c: 563:    write_ds1307(0x02, clock_reg[0] );
+[e $ ! == -> _key `i -> 47 `i 190  ]
+"564
+[; ;define_black_box.c: 564:    mask = ((new_time[1] / 10 ) << 4 ) | new_time[1] % 10 ;
+{
+"565
+[; ;define_black_box.c: 565:    clock_reg[1] = (clock_reg[1] & 0x80) | mask;
+[e $ ! > -> ++ F1082 -> -> 1 `i `uc `i -> 1 `i 191  ]
+"566
+[; ;define_black_box.c: 566:    write_ds1307(0x01, clock_reg[1] );
+{
+[e = F1082 -> -> 0 `i `uc ]
+}
+[e :U 191 ]
+"567
+[; ;define_black_box.c: 567:    mask = ((new_time[2] / 10 ) << 4 ) | new_time[2] % 10 ;
+}
+[e :U 190 ]
+"568
+[; ;define_black_box.c: 568:    clock_reg[2] = (clock_reg[2] & 0x80) | mask;
+[e $ ! == -> _key `i -> 31 `i 192  ]
+"569
+[; ;define_black_box.c: 569:    write_ds1307(0x00, clock_reg[2] );
+{
+"570
+[; ;define_black_box.c: 570:             clear_screen();
+[e ( _get_time (1 &U _clock_reg ]
+"571
+[; ;define_black_box.c: 571: 
+[e = _mask -> | << / *U + &U F1081 * -> -> -> 0 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> 4 `i % *U + &U F1081 * -> -> -> 0 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui `uc ]
+"572
+[; ;define_black_box.c: 572: 
+[e = *U + &U _clock_reg * -> -> -> 0 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux -> | & -> *U + &U _clock_reg * -> -> -> 0 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux `i -> 192 `i -> _mask `i `uc ]
+"573
+[; ;define_black_box.c: 573:             time_flag=1;
+[e ( _write_ds1307 (2 , -> -> 2 `i `uc *U + &U _clock_reg * -> -> -> 0 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux ]
+"574
+[; ;define_black_box.c: 574:     }
+[e = _mask -> | << / *U + &U F1081 * -> -> -> 1 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> 4 `i % *U + &U F1081 * -> -> -> 1 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui `uc ]
+"575
+[; ;define_black_box.c: 575: 
+[e = *U + &U _clock_reg * -> -> -> 1 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux -> | & -> *U + &U _clock_reg * -> -> -> 1 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux `i -> 128 `i -> _mask `i `uc ]
+"576
+[; ;define_black_box.c: 576:      if(count++==10)
+[e ( _write_ds1307 (2 , -> -> 1 `i `uc *U + &U _clock_reg * -> -> -> 1 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux ]
+"577
+[; ;define_black_box.c: 577:         {
+[e = _mask -> | << / *U + &U F1081 * -> -> -> 2 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> 4 `i % *U + &U F1081 * -> -> -> 2 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui `uc ]
+"578
+[; ;define_black_box.c: 578:             count=0;
+[e = *U + &U _clock_reg * -> -> -> 2 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux -> | & -> *U + &U _clock_reg * -> -> -> 2 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux `i -> 128 `i -> _mask `i `uc ]
+"579
+[; ;define_black_box.c: 579:             blinking=!blinking;
+[e ( _write_ds1307 (2 , -> -> 0 `i `uc *U + &U _clock_reg * -> -> -> 2 `i `ui `ux -> -> # *U &U _clock_reg `ui `ux ]
+"580
+[; ;define_black_box.c: 580:         clcd_putch( new_time[0] / 10 + 48, (0xC0 + 0));
+[e ( _clear_screen ..  ]
+"583
+[; ;define_black_box.c: 583:   clcd_putch( new_time[1] / 10 + 48, (0xC0 + 3));
+[e = _time_flag -> -> 1 `i `uc ]
+"584
+[; ;define_black_box.c: 584:   clcd_putch( new_time[1] % 10 + 48, (0xC0 + 4));
+}
+[e :U 192 ]
+"586
+[; ;define_black_box.c: 586:   clcd_putch( new_time[2] / 10 + 48 , (0xC0 + 6));
+[e $ ! == -> ++ F1084 -> -> 1 `i `uc `i -> 10 `i 193  ]
+"587
+[; ;define_black_box.c: 587:   clcd_putch( new_time[2] % 10 + 48, (0xC0 + 7));
+{
+"588
+[; ;define_black_box.c: 588: 
+[e = F1084 -> -> 0 `i `uc ]
+"589
+[; ;define_black_box.c: 589: 
+[e = F1083 -> -> ! != -> F1083 `i -> 0 `i `i `uc ]
+"590
+[; ;define_black_box.c: 590:             if(blinking)
+[e ( _clcd_putch (2 , -> + / *U + &U F1081 * -> -> -> 0 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> -> 48 `i `ui `uc -> + -> 192 `i -> 0 `i `uc ]
+"591
+[; ;define_black_box.c: 591:             {
+[e ( _clcd_putch (2 , -> + % *U + &U F1081 * -> -> -> 0 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> -> 48 `i `ui `uc -> + -> 192 `i -> 1 `i `uc ]
+"592
+[; ;define_black_box.c: 592:                 if(modify==0)
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 192 `i -> 2 `i `uc ]
+"593
+[; ;define_black_box.c: 593:                 { clcd_print("  ",(0xC0 + 0)); }
+[e ( _clcd_putch (2 , -> + / *U + &U F1081 * -> -> -> 1 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> -> 48 `i `ui `uc -> + -> 192 `i -> 3 `i `uc ]
+"594
+[; ;define_black_box.c: 594:                 else if(modify==1)
+[e ( _clcd_putch (2 , -> + % *U + &U F1081 * -> -> -> 1 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> -> 48 `i `ui `uc -> + -> 192 `i -> 4 `i `uc ]
+"595
+[; ;define_black_box.c: 595:                 { clcd_print("  ",(0xC0 + 3)); }
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 192 `i -> 5 `i `uc ]
+"596
+[; ;define_black_box.c: 596:                 else if(modify==2)
+[e ( _clcd_putch (2 , -> + / *U + &U F1081 * -> -> -> 2 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> -> 48 `i `ui `uc -> + -> 192 `i -> 6 `i `uc ]
+"597
+[; ;define_black_box.c: 597:                 { clcd_print("  ",(0xC0 + 6)); }
+[e ( _clcd_putch (2 , -> + % *U + &U F1081 * -> -> -> 2 `i `ui `ux -> -> # *U &U F1081 `ui `ux -> -> 10 `i `ui -> -> 48 `i `ui `uc -> + -> 192 `i -> 7 `i `uc ]
+"600
+[; ;define_black_box.c: 600: 
+[e $ ! != -> F1083 `i -> 0 `i 194  ]
+"601
+[; ;define_black_box.c: 601:         if(time_flag==1)
+{
+"602
+[; ;define_black_box.c: 602:         {
+[e $ ! == -> F1082 `i -> 0 `i 195  ]
+"603
+[; ;define_black_box.c: 603:             return_time=5;
+{
+[e ( _clcd_print (2 , :s 32C -> + -> 192 `i -> 0 `i `uc ]
+}
+[e $U 196  ]
+"604
+[; ;define_black_box.c: 604:             TMR2ON=1;
+[e :U 195 ]
+[e $ ! == -> F1082 `i -> 1 `i 197  ]
+"605
+[; ;define_black_box.c: 605:             while(return_time)
+{
+[e ( _clcd_print (2 , :s 33C -> + -> 192 `i -> 3 `i `uc ]
+}
+[e $U 198  ]
+"606
+[; ;define_black_box.c: 606:             {
+[e :U 197 ]
+[e $ ! == -> F1082 `i -> 2 `i 199  ]
+"607
+[; ;define_black_box.c: 607:                 clcd_print(" TIME CHANGED ",(0x80 + 1));
+{
+[e ( _clcd_print (2 , :s 34C -> + -> 192 `i -> 6 `i `uc ]
+}
+[e :U 199 ]
+[e :U 198 ]
+[e :U 196 ]
+"608
+[; ;define_black_box.c: 608:                 clcd_print(" SUCCESSFULLY ",(0xC0 + 1));
+}
+[e :U 194 ]
+"609
+[; ;define_black_box.c: 609: 
+}
+[e :U 193 ]
+"611
+[; ;define_black_box.c: 611:             return 0x11;
+[e $ ! == -> _time_flag `i -> 1 `i 200  ]
+"612
+[; ;define_black_box.c: 612:         }
+{
+"613
+[; ;define_black_box.c: 613:         else
+[e = _return_time -> -> 5 `i `uc ]
+"614
+[; ;define_black_box.c: 614:         { return 0x22;}
+[e = _TMR2ON -> -> 1 `i `b ]
+"615
+[; ;define_black_box.c: 615: 
+[e $U 201  ]
+[e :U 202 ]
+"616
+[; ;define_black_box.c: 616: }
+{
+"617
+[e ( _clcd_print (2 , :s 35C -> + -> 128 `i -> 1 `i `uc ]
+"618
+[e ( _clcd_print (2 , :s 36C -> + -> 192 `i -> 1 `i `uc ]
+"620
+}
+[e :U 201 ]
+"615
+[; ;define_black_box.c: 615: 
+[e $ != -> _return_time `i -> 0 `i 202  ]
+[e :U 203 ]
+"621
+[e ) -> -> 17 `i `uc ]
+[e $UE 179  ]
+"622
+}
+[e $U 204  ]
+"623
+[e :U 200 ]
+"624
+{
+[e ) -> -> 34 `i `uc ]
+[e $UE 179  ]
+}
+[e :U 204 ]
+"626
+[e :UE 179 ]
+}
+[a 10C 65 116 116 101 109 112 116 32 82 101 109 97 105 110 115 0 ]
+[a 8C 32 119 97 105 116 46 46 32 32 54 48 115 101 99 115 0 ]
+[a 1C 86 105 101 119 32 76 111 103 0 ]
+[a 2C 67 108 101 97 114 32 76 111 103 0 ]
+[a 3C 68 111 119 110 108 111 97 100 32 76 111 103 0 ]
+[a 4C 83 101 116 32 84 105 109 101 0 ]
+[a 5C 67 104 97 110 103 101 32 80 97 115 115 119 111 114 100 0 ]
+[a 22C 85 65 82 84 0 ]
+[a 12C 35 32 84 73 77 69 32 32 32 32 32 69 32 32 83 80 0 ]
+[a 14C 35 32 84 73 77 69 32 32 32 32 32 69 32 32 83 80 0 ]
+[a 19C 35 32 84 73 77 69 32 32 32 32 32 69 32 32 83 80 0 ]
+[a 21C 35 32 84 73 77 69 32 32 32 32 32 69 32 32 83 80 0 ]
+[a 24C 35 32 84 73 77 69 32 32 32 32 32 69 32 32 83 80 0 ]
+[a 6C 32 32 84 73 77 69 32 32 32 32 32 69 32 32 83 80 0 ]
+[a 27C 69 78 84 69 82 32 78 69 87 32 80 65 83 83 58 0 ]
+[a 23C 76 111 103 115 32 58 0 ]
+[a 31C 84 105 109 101 32 40 72 72 58 77 77 58 83 83 41 0 ]
+[a 13C 32 78 111 32 76 111 103 115 32 70 111 117 110 100 32 0 ]
+[a 20C 32 78 111 32 76 111 103 115 32 70 111 117 110 100 32 0 ]
+[a 30C 32 83 85 67 67 69 83 83 70 85 76 76 89 32 0 ]
+[a 36C 32 83 85 67 67 69 83 83 70 85 76 76 89 32 0 ]
+[a 11C 32 69 78 84 69 82 32 80 65 83 83 87 79 82 68 32 0 ]
+[a 9C 32 87 82 79 78 71 32 80 65 83 83 87 79 82 68 32 0 ]
+[a 7C 32 89 79 85 39 82 32 66 76 79 67 75 69 68 32 0 ]
+[a 29C 32 80 65 83 83 32 67 72 65 78 71 69 68 32 0 ]
+[a 35C 32 84 73 77 69 32 67 72 65 78 71 69 68 32 0 ]
+[a 16C 32 32 83 85 67 67 69 83 83 70 85 76 76 89 32 32 0 ]
+[a 18C 32 32 83 85 67 67 69 83 83 70 85 76 76 89 32 32 0 ]
+[a 26C 32 32 83 85 67 67 69 83 83 70 85 76 32 32 0 ]
+[a 28C 35 80 65 83 83 87 79 82 68 32 32 0 ]
+[a 15C 32 32 76 79 71 83 32 67 76 69 65 82 69 68 32 32 0 ]
+[a 17C 32 32 76 79 71 83 32 67 76 69 65 82 69 68 32 32 0 ]
+[a 25C 32 76 79 71 83 32 68 79 87 78 76 79 65 68 32 32 0 ]
+[a 32C 32 32 0 ]
+[a 33C 32 32 0 ]
+[a 34C 32 32 0 ]

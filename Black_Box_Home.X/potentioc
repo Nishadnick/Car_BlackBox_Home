@@ -1,0 +1,31 @@
+/*
+ * File:   main.c
+ */
+
+#include <xc.h>
+#include "main.h"
+
+#pragma config WDTE = OFF        // Watchdog Timer Enable bit (WDT disabled)
+#define PERIOD                 102
+#define MAX_DUTY              102
+
+
+void knob_control(unsigned short adc_reg_val_1)
+{
+    char buff[3];
+    unsigned short val=0;
+    int i;    
+    val=(adc_reg_val_1 / 10);
+    if(val>99)
+    {
+        val=99;
+    }
+    buff[0] = (val / 10) + '0';//10%10 -> 0 + '0'     
+    buff[1] = (val% 10) + '0';//10%10 -> 0 + '0' 
+    buff[2] = '\0';    
+    clcd_putch(buff[0], LINE2(14));   
+    clcd_putch(buff[1], LINE2(15)); 
+    
+}
+
+

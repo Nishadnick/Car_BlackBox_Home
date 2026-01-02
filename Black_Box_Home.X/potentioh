@@ -1,0 +1,11 @@
+/* 
+ * File:   potentio.h
+ */
+
+#ifndef POTENTIO_H
+#define	POTENTIO_H
+
+void knob_control(unsigned short adc_reg_val_1);
+
+#endif	/* POTENTIO_H */
+

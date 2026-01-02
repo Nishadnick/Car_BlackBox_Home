@@ -1,0 +1,72 @@
+/*
+ * File:   main.c
+ */
+
+#include <xc.h>
+#include "digital_keypad.h"
+//#include "clcd.h"
+#include "ssd.h"
+#include "i2c.h"
+#include "ds1307.h"
+
+#pragma config WDTE = OFF        // Watchdog Timer Enable bit (WDT disabled)
+
+unsigned long int count;
+static void init_config(void) 
+{
+    init_i2c(100000); //100K
+    init_ds1307();
+    init_digital_keypad();
+    init_ssd();
+    //count=eeprom_read(0x00)*1000 + eeprom_read(0x01)*100 + eeprom_read(0x02)*10 + eeprom_read(0x03);
+    //count=read_ds1307(0x0A)*1000 +read_ds1307(0x0B)*100 + read_ds1307(0x0C)*10 +read_ds1307(0x0D);
+                 
+}
+///read_ds1307
+//write_ds1307
+void main(void) {
+    unsigned char key=0,mode=0;
+    
+    unsigned char ssd[MAX_SSD_CNT];
+    unsigned char digits[10] = {ZERO, ONE, TWO, THREE, FOUR, FIVE, SIX, SEVEN, EIGHT, NINE};
+                           //     0     1   2    3       4     5    .......................
+    unsigned long int   count=0;
+    init_config();
+    unsigned int wait=0;
+            count=read_ds1307(0x0A)*1000 +read_ds1307(0x0B)*100 + read_ds1307(0x0C)*10 +read_ds1307(0x0D);
+    while (1) 
+    {        
+        key = read_digital_keypad(STATE);       
+        if(key==SW1 && wait++<100)
+        //if(key==SW1)
+        {      
+            wait=0;
+            if(count++==999)
+            {    count=0;   }                       
+        }
+        else if(read_digital_keypad(LEVEL)==SW1 && wait++>=100) //this is long presss
+        {         
+            wait=0;
+             {
+                count=0;
+               //count = eeprom_read(0x00)*1000 + eeprom_read(0x01)*100 + eeprom_read(0x02)*10 + eeprom_read(0x03);
+            }    
+        }  
+        if(key==SW2)// && wait++<100)
+        {
+            wait=0;
+            write_ds1307(0x0D,count%10);
+            write_ds1307(0x0C,(count/10)%10);
+            write_ds1307(0x0B,(count/100)%10);
+            write_ds1307(0x0A,count/1000); 
+        } 
+
+        //Count Display
+            ssd[3] = digits[count%10]; // count%10 : 7 : digits[count%10] : digits[7]
+            ssd[2] = digits[(count/10)%10]; //count/10 : 456%10 : 6
+            ssd[1] = digits[(count/100)%10]; //count/100: 45%10 : 5
+            ssd[0] = digits[count/1000]; //
+            display(ssd); 
+    }           
+    return;
+}
